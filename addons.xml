@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addons>
+<addon id="plugin.video.kodistream" name="KodiStream" version="1.0.0" provider-name="JoseManuel1980">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="addon.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="es_ES">KodiStream</summary>
+    <description lang="es_ES">Reproductor de vídeo con integración oficial de la API de AllDebrid para enlaces autorizados.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <source>https://github.com/JoseManuel1980/kodistream</source>
+    <news>Versión inicial: autorización AllDebrid, cuenta, enlaces guardados y reproducción de enlaces autorizados.</news>
+    <assets>
+      <icon>resources/icon.png</icon>
+    </assets>
+  </extension>
+</addon>
+</addons>
